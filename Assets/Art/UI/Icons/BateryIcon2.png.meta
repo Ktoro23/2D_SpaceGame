@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      BateryIcon2_0: 8881981149246345357
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

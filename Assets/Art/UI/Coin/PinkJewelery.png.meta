@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      PinkJewelery_0: -313491880563498821
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

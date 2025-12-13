@@ -322,7 +322,15 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Lvl1Star_0: -8283998795119392053
+      Lvl1Star_1: 4856593075525068767
+      Lvl1Star_2: 8696005016434225332
+      Lvl1Star_3: -1600074915984528443
+      Lvl1Star_4: 7408289953217533306
+      Lvl1Star_5: 7241552069509132337
+      Lvl1Star_6: 8828736131266691085
+      Lvl1Star_7: -1637130385972902920
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

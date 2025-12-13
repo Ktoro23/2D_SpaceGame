@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Shop_WatchAds_0: -612595102135070243
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Btn_RemoveAds_Normal_0: -8608627329040595336
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

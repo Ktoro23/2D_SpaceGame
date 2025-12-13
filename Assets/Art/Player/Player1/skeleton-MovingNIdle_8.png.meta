@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      skeleton-MovingNIdle_8_0: 2971758153106209554
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

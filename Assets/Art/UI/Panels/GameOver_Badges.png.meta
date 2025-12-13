@@ -247,7 +247,12 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      GameOver_Badges_0: -4956150248659128661
+      GameOver_Badges_1: 2456436754343307561
+      GameOver_Badges_2: -8306431144983480274
+      GameOver_Badges_3: 645723825665971167
+      GameOver_Badges_4: 801713287062524013
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

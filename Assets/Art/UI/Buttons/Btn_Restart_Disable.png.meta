@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Btn_Restart_Disable_0: 5972558253302145529
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

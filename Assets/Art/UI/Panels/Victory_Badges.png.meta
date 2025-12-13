@@ -372,7 +372,17 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Victory_Badges_0: -228938542791737628
+      Victory_Badges_1: -7328035978173905119
+      Victory_Badges_2: -7869956246062830888
+      Victory_Badges_3: -7003336847304154619
+      Victory_Badges_4: 1590861245958677296
+      Victory_Badges_5: 8472172360679379039
+      Victory_Badges_6: 4844537009160240373
+      Victory_Badges_7: 3612113953236402721
+      Victory_Badges_8: -8091281326975038903
+      Victory_Badges_9: -6912704405742246257
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

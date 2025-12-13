@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Leaderboard_Star1_0: 8411473109203373283
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

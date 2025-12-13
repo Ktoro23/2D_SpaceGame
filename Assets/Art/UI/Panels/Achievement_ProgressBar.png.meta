@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Achievement_ProgressBar_0: 1681524193916164640
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
