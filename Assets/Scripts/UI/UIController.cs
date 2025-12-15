@@ -47,6 +47,7 @@ public class UIController : MonoBehaviour
     public void updateExperienceSlider(float current, float max)
     {
         float normalizedCurrent = Mathf.InverseLerp(0, max, current);
+        
         experienceImage.fillAmount = normalizedCurrent;
         experienceText.text = current.ToString("F0") + "/" + max.ToString("F0");
 

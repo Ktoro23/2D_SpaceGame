@@ -112,6 +112,7 @@ public class GameManger : MonoBehaviour
         if (UIController.Instance.pausePanel.activeSelf == false)
         {
             UIController.Instance.pausePanel.SetActive(true);
+            gameplayUI.SetActive(false);
             Time.timeScale = 0f;
         }
         else

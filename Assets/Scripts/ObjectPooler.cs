@@ -110,4 +110,5 @@ public enum PoolTypes
     PowerUpAtt,
     PowerUpShield,
     Coin,
+    CoinShpePlus,
 }
