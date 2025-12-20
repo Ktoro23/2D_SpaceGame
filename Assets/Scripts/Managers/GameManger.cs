@@ -55,7 +55,6 @@ public class GameManger : MonoBehaviour
 
         baseScrollSpeed = worldSpeed;
 
-        LoadCoins();
     }
 
     private void Start()
@@ -135,7 +134,7 @@ public class GameManger : MonoBehaviour
 
     public void NextLevel()
     {
-        SaveCoins();
+       
 
         Time.timeScale = 1f; // make sure game unpauses
         int currentIndex = SceneManager.GetActiveScene().buildIndex;
